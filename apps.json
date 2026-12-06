@@ -17,5 +17,12 @@
     "name": "Gym",
     "description": "Workout log",
     "agentNote": "`data/` is the only copy of real user data. Never delete or overwrite it."
+  },
+  {
+    "repo": "life-habits",
+    "subdomain": "habits",
+    "name": "Habits",
+    "description": "Daily habits, streaks and a coal that nags",
+    "agentNote": "`data/` is the only copy of real user data and holds the bot token and push keys. Never delete, overwrite or print it."
   }
 ]

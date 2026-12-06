@@ -9,6 +9,7 @@ The apps live in their own repos but are one project. The hub logs you in for ev
 | Courtside | [life-courtside](https://github.com/BohdanMoroz11/life-courtside) | NBA: which games to watch tonight, standings and a second screen for live games. [nba.bohdanmoroz.com](https://nba.bohdanmoroz.com) |
 | Touchline | [life-touchline](https://github.com/BohdanMoroz11/life-touchline) | Football: a second screen for watching matches. [football.bohdanmoroz.com](https://football.bohdanmoroz.com) |
 | Gym | [life-gym](https://github.com/BohdanMoroz11/life-gym) | A workout log with as little logging effort as possible. [gym.bohdanmoroz.com](https://gym.bohdanmoroz.com) |
+| Habits | [life-habits](https://github.com/BohdanMoroz11/life-habits) | Daily habits with streaks, freezes and a mascot that nags by push and Telegram. [habits.bohdanmoroz.com](https://habits.bohdanmoroz.com) |
 
 See `AGENTS.md` for how it all fits together.
 
